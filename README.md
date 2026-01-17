@@ -96,14 +96,16 @@ possible after corresponding answer. Our goal is to get expected class to be
 as small as possible. If we treat all options in $P$ as equally possible, so
 the probability of the actual number being in class $C \in P / \sim_g$ can
 be calculated as $|C| / |P|$ and the size of expected class then would be
-$$expected\_size(P, g) = \sum_{C \in P / \sim_g} \frac{|C|}{|P|}\cdot |C|.$$
+
+$$expectedsize(P, g) = \sum_{C \in P / \sim_g} \frac{|C|}{|P|}\cdot |C|.$$
 
 So, the algorithm goes as following.
 
 At some step of the game we have set of all number that are still possible $P$.
 If $|P| = 1$, then we should return the only option; if $|P| = 2$ we should
 choose randomly and return this option. Otherwise we return
-$$g^* = \arg \min_{g \in G} expected\_size(P, g).$$
+
+$$g^* = \arg \min_{g \in G} expectedsize(P, g).$$
 
 ## Implementation
 
