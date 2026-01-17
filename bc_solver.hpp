@@ -67,6 +67,7 @@ public:
 
   int bulls(result_t result) const { return result / (m_n_digits + 1); }
   int cows(result_t result) const { return result % (m_n_digits + 1); }
+  result_t to_result(int bulls, int cows) { return bulls * (m_n_digits + 1) + cows; }
 
   unsigned int base() const { return m_base; }
   unsigned int n_digits() const { return m_n_digits; }
